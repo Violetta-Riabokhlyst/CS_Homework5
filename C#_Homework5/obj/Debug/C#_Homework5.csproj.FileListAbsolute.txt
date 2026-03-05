@@ -1,0 +1,7 @@
+C:\Users\viola\source\repos\C#_Homework5\C#_Homework5\bin\Debug\C#_Homework5.exe.config
+C:\Users\viola\source\repos\C#_Homework5\C#_Homework5\bin\Debug\C#_Homework5.exe
+C:\Users\viola\source\repos\C#_Homework5\C#_Homework5\bin\Debug\C#_Homework5.pdb
+C:\Users\viola\source\repos\C#_Homework5\C#_Homework5\obj\Debug\C#_Homework5.csproj.AssemblyReference.cache
+C:\Users\viola\source\repos\C#_Homework5\C#_Homework5\obj\Debug\C#_Homework5.csproj.CoreCompileInputs.cache
+C:\Users\viola\source\repos\C#_Homework5\C#_Homework5\obj\Debug\C#_Homework5.exe
+C:\Users\viola\source\repos\C#_Homework5\C#_Homework5\obj\Debug\C#_Homework5.pdb
